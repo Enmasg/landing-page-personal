@@ -1,0 +1,62 @@
+:root {
+  /* Color */
+  --primary-color: hsl(225, 100%, 65%);
+  --dark-color: #0f172a;
+  --text-color: #334155;
+  --light-color: #ffffff;
+  --background-color: #f8fafc;
+
+  /* Spacing */
+
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 2rem;
+  --spacing-xl: 4rem;
+
+  /* Border */
+
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  /* Shadow */
+
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+header {
+  background-color: var(--light-color);
+  padding: var(--spacing-md) var(--spacing-lg);
+  box-shadow: var(--shadow);
+}
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: var(--spacing-lg);
+  margin-right: var(--spacing-lg);
+}
+nav ul li a {
+  text-decoration: none;
+  color: var(--text-color);
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+.logo {
+  font-size: 2rem;
+  font-weight: bold;
+  color: var(--primary-color);
+  margin-left: var(--spacing-lg);
+}
+nav a:hover {
+  color: var(--primary-color);
+}
