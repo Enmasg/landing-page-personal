@@ -4,13 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Personal Landing Page</title>
-    <link rel="stylesheet" href="CSS/reset.css/style.css" />
+    <link rel="stylesheet" href="CSS/reset.css" />
+    <link rel="stylesheet" href="CSS/styles.css" />
   </head>
-  <body>
+  <body class="body">
     <header>
-      <nav>
+      <nav class="navbar-container">
         <div class="logo">EnmaDev</div>
-        <ul>
+        <ul class="nav-links">
           <li><a href="#about">About Me</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#stack">Stack</a></li>
@@ -18,96 +19,97 @@
         </ul>
       </nav>
     </header>
+    <main>
+      <section class="about-container" id="about">
+        <div class="about-content">
+          <span class="badge"> Full-Stack Developer </span>
 
-    <section class="about" id="about">
-      <div class="about-content">
-        <span class="badge"> Full-Stack Developer </span>
+          <h1>Crafting elegant solutions through clean code</h1>
 
-        <h1>Crafting elegant solutions through clean code</h1>
+          <p>
+            Hello! I'm Enma, a passionate developer with experience in web
+            development, mobile app development, and software engineering. I
+            love creating innovative solutions and learning new technologies.
+          </p>
 
-        <p>
-          Hello! I'm Enma, a passionate developer with experience in web
-          development, mobile app development, and software engineering. I love
-          creating innovative solutions and learning new technologies.
-        </p>
-
-        <div class="buttons">
-          <a href="#">View Projects</a>
-          <a href="#">GitHub</a>
+          <div class="buttons">
+            <a href="#">View Projects</a>
+            <a href="#">GitHub</a>
+          </div>
         </div>
-      </div>
 
-      <!--<div class="hero-code">
+        <!--<div class="hero-code">
             Tarjeta de código 
           </div> -->
-    </section>
-    <!-- comentarios de proyecto-->
+      </section>
+      <!-- comentarios de proyecto-->
 
-    <section class="stack" id="stack">
-      <div class="acordion">
-        <div class="item">
-          <h2>Frontend</h2>
-          <h3>HTML5 CSS3 Tailwind CSS JavaScript</h3>
+      <section class="stack-container" id="stack">
+        <div class="acordion">
+          <div class="item">
+            <h2>Frontend</h2>
+            <h3>HTML5 CSS3 Tailwind CSS JavaScript</h3>
+          </div>
+
+          <div class="item">
+            <h2>Herramientas</h2>
+            <h3>Git GitHub VSCode</h3>
+          </div>
+
+          <div class="item">
+            <h2>Frameworks</h2>
+            <h3>React Vue.js Node.js</h3>
+          </div>
         </div>
+      </section>
 
-        <div class="item">
-          <h2>Herramientas</h2>
-          <h3>Git GitHub VSCode</h3>
+      <section class="projects-container" id="projects">
+        <h2>Projects</h2>
+        <div class="project-list">
+          <div class="project-card">
+            <h3>Project One</h3>
+            <p>
+              A web application that allows users to track their tasks and
+              manage their time effectively.
+            </p>
+            <a href="#">View Project</a>
+          </div>
+
+          <div class="project-card">
+            <h3>Project Two</h3>
+            <p>
+              A mobile app that helps users find nearby restaurants and read
+              reviews from other customers.
+            </p>
+            <a href="#">View Project</a>
+          </div>
+
+          <div class="project-card">
+            <h3>Project Three</h3>
+            <p>
+              A software tool that automates data analysis and visualization for
+              business intelligence.
+            </p>
+            <a href="#">View Project</a>
+          </div>
         </div>
+      </section>
 
-        <div class="item">
-          <h2>Frameworks</h2>
-          <h3>React Vue.js Node.js</h3>
-        </div>
-      </div>
-    </section>
-
-    <section class="projects" id="projects">
-      <h2>Projects</h2>
-      <div class="project-list">
-        <div class="project-card">
-          <h3>Project One</h3>
-          <p>
-            A web application that allows users to track their tasks and manage
-            their time effectively.
-          </p>
-          <a href="#">View Project</a>
-        </div>
-
-        <div class="project-card">
-          <h3>Project Two</h3>
-          <p>
-            A mobile app that helps users find nearby restaurants and read
-            reviews from other customers.
-          </p>
-          <a href="#">View Project</a>
-        </div>
-
-        <div class="project-card">
-          <h3>Project Three</h3>
-          <p>
-            A software tool that automates data analysis and visualization for
-            business intelligence.
-          </p>
-          <a href="#">View Project</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact" id="contact">
-      <h2>Contact Me</h2>
-      <p>
-        If you'd like to get in touch, feel free to reach out through any of the
-        platforms below:
-      </p>
-      <ul>
-        <li><a href="#">Email: enma@example.com</a></li>
-        <li><a href="#">GitHub: EnmaDev</a></li>
-        <li><a href="#">LinkedIn: EnmaDev</a></li>
-      </ul>
-    </section>
+      <section class="contact-container" id="contact">
+        <h2>Contact Me</h2>
+        <p>
+          If you'd like to get in touch, feel free to reach out through any of
+          the platforms below:
+        </p>
+        <ul>
+          <li><a href="#">Email: enmanuelsg20@gmail.com</a></li>
+          <li><a href="#">GitHub: EnmaDev</a></li>
+          <li><a href="#">LinkedIn: EnmaDev</a></li>
+        </ul>
+      </section>
+    </main>
+    <footer class="footer">
+      <p>&copy; 2024 EnmaDev. All rights reserved.</p>
+    </footer>
   </body>
-  <footer class="footer">
-    <p>&copy; 2024 EnmaDev. All rights reserved.</p>
-  </footer>
 </html>
