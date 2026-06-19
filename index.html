@@ -4,25 +4,25 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Personal Landing Page</title>
-    <link rel="stylesheet" href="CSS/reset.css" />
-    <link rel="stylesheet" href="CSS/styles.css" />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/styles.css" />
   </head>
-  <body class="body">
+  <body>
     <header>
       <nav class="navbar-container">
-        <div class="logo">EnmaDev</div>
+        <div class="logo">&lt;EnmaDev&gt;</div>
         <ul class="nav-links">
           <li><a href="#about">About Me</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#stack">Stack</a></li>
-          <li><a href="#contact">Contact</a></li>
         </ul>
+        <a href="#contact" class="btn" >Contact</a>
       </nav>
     </header>
     <main>
-      <section class="about-container" id="about">
+      <section id="about" class="about-section">
         <div class="about-content">
-          <span class="badge"> Full-Stack Developer </span>
+          <span class="badge">Full-Stack Developer</span>
 
           <h1>Crafting elegant solutions through clean code</h1>
 
@@ -33,18 +33,36 @@
           </p>
 
           <div class="buttons">
-            <a href="#">View Projects</a>
-            <a href="#">GitHub</a>
+            <a href="#projects">View Projects</a>
+            <a href="https://github.com/EnmaDev" target="_blank" rel="noreferrer">GitHub</a>
           </div>
         </div>
+      <section id="hero">  
+        <div class="hero-container">
+            <div class="hero-card">
+                <h2>&lt;EnmaDev&gt;</h2>
+                <pre>
+                  const EnmaDev = {
+                    name: "Enmanuel",
+                    role: "Full-Stack Developer",
+                    skills: ["HTML", "CSS", "JavaScript", "React", "Node.js"],
+                    experience: "3 years",
+                    contact: {
+                      email: "enmanuel@example.com"
+                    }
+                  };
+                </pre>
+            </div>
+        </div>
+      </section>
 
-        <!--<div class="hero-code">
-            Tarjeta de código 
-          </div> -->
       </section>
       <!-- comentarios de proyecto-->
 
       <section class="stack-container" id="stack">
+
+        <h2>My Stack</h2>
+
         <div class="acordion">
           <div class="item">
             <h2>Frontend</h2>
@@ -102,9 +120,9 @@
           the platforms below:
         </p>
         <ul>
-          <li><a href="#">Email: enmanuelsg20@gmail.com</a></li>
-          <li><a href="#">GitHub: EnmaDev</a></li>
-          <li><a href="#">LinkedIn: EnmaDev</a></li>
+          <li><a href="mailto:enmanuelsg20@gmail.com">Email: enmanuelsg20@gmail.com</a></li>
+          <li><a href="https://github.com/EnmaDev" target="_blank" rel="noreferrer">GitHub: EnmaDev</a></li>
+          <li><a href="https://www.linkedin.com/in/EnmaDev" target="_blank" rel="noreferrer">LinkedIn: EnmaDev</a></li>
         </ul>
       </section>
     </main>
